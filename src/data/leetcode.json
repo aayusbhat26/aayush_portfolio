@@ -1,8 +1,8 @@
 {
   "username": "Aayush_Kumar_Bhat_08",
   "solved": 761,
-  "easy": 232,
-  "medium": 425,
+  "easy": 231,
+  "medium": 426,
   "hard": 104,
   "rating": 2103,
   "badge": "Knight",
@@ -10,9 +10,9 @@
   "globalRanking": 13400,
   "totalParticipants": 894294,
   "topPercentage": 1.56,
-  "activeDays": 133,
+  "activeDays": 131,
   "currentStreak": 22,
-  "submissionsLastYear": 305,
-  "syncedAt": "2026-11-30T13:51:35.770Z",
+  "submissionsLastYear": 297,
+  "syncedAt": "2026-12-01T21:18:56.893Z",
   "profileUrl": "https://leetcode.com/u/Aayush_Kumar_Bhat_08/"
 }
